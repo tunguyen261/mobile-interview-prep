@@ -2,11 +2,11 @@
 
 > **Chuyển ngôn ngữ:** [English](../en/README.md) | [Trang chủ](../README.md)
 
-Thư mục này chứa trọn bộ **10 bài giảng tự học** được biên soạn toàn diện theo yêu cầu tuyển dụng **Mobile Engineer (3+ năm kinh nghiệm)** — phủ đầy đủ từ nền tảng cốt lõi (**Architecture, DSA/OOP, State Management, Memory & Concurrency**) tới năng lực **Platform-level, Performance, Tooling, Testing/Security, AI-assisted Engineering và Kỹ năng mềm**.
+Thư mục này chứa trọn bộ **11 bài giảng tự học** được biên soạn toàn diện theo yêu cầu tuyển dụng **Mobile Engineer (3+ năm kinh nghiệm)** — phủ đầy đủ từ nền tảng cốt lõi (**Architecture, DSA/OOP, State Management, Memory & Concurrency**) tới năng lực **Platform-level, Performance, Tooling, Testing/Security, Build & CI/CD Deployment, AI-assisted Engineering và Kỹ năng mềm**.
 
 ---
 
-## Mục Lục Bài Giảng (10 Bài)
+## Mục Lục Bài Giảng (11 Bài)
 
 | # | Bài giảng | Nội dung trọng tâm |
 | :---: | :--- | :--- |
@@ -20,6 +20,7 @@ Thư mục này chứa trọn bộ **10 bài giảng tự học** được biên
 | 08 | [08-ai-assisted-engineering.md](./08-ai-assisted-engineering.md) | Cách sử dụng AI hiện đại cho Mobile Engineer: Spec-first workflow, kỹ năng review/chặn 6 bẫy ẩn của AI, và tư duy tích hợp AI (Streaming SSE, On-device ML) |
 | 09 | [09-testing-security-and-release.md](./09-testing-security-and-release.md) | Test Pyramid, Fake vs Mock, Async/Snapshot Test; Mobile Security (Keystore/Keychain, SSL Pinning, Obfuscation); CI/CD, Feature Flags & Staged Rollout |
 | 10 | [10-tooling-persistence-navigation-and-debugging.md](./10-tooling-persistence-navigation-and-debugging.md) | Build Tooling (Gradle/R8 vs Xcode/Linking/dSYM), Production Debugging (ANR `traces.txt`, `0x8badf00d`, Jetsam), SQLite WAL/Migration & Deep Link Architecture |
+| 11 | [11-build-and-cicd-deployment-guide.md](./11-build-and-cicd-deployment-guide.md) | Hướng dẫn thực chiến Build App & CI/CD Deployment: Flavors/`.xcconfig`, Code Signing tự động (Play App Signing, Fastlane Match, ASC API Key), mẫu GitHub Actions + Fastlane |
 
 ---
 
@@ -28,5 +29,5 @@ Thư mục này chứa trọn bộ **10 bài giảng tự học** được biên
 - **Tuần 1 — Platform Internals & Memory**: Đọc kỹ **Bài 03 (Android)** hoặc **Bài 04 (iOS)** + thực hành mở Profiler/Instruments trên app thật.
 - **Tuần 2 — Concurrency, State & DSA/OOD**: Ôn lại phần Concurrency + **Bài 07 (State Management)** + **Bài 02 (DSA, OOP & LLD)**, code lại 15–20 bài DSA và `LRUCache`.
 - **Tuần 3 — Architecture & Platform Tooling**: Học **Bài 01 (System Design)** + **Bài 10 (Build Tooling, SQLite, Deep Linking, Crash/ANR Debugging)**. Tự vẽ 3 hệ thống (News Feed, Image Loader, Offline-first Sync).
-- **Tuần 4 — Performance, Quality, Security & AI**: Học **Bài 05 (Performance)** + **Bài 09 (Testing, Security, Release)** + **Bài 08 (AI-Assisted Engineering)**.
+- **Tuần 4 — Performance, Quality, Security, CI/CD & AI**: Học **Bài 05 (Performance)** + **Bài 09 (Testing, Security, Release)** + **Bài 11 (Build & CI/CD Deployment)** + **Bài 08 (AI-Assisted Engineering)**.
 - **Tuần 5 — Soft Skills & Mock Interview**: Học **Bài 06**, viết ra 5 câu chuyện STAR có số liệu thực tế và luyện trả lời to thành tiếng theo thời gian giới hạn.

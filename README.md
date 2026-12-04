@@ -2,7 +2,7 @@
 
 > **Languages / Ngôn ngữ:** [**English (`en/`)**](./en/README.md) | [**Tiếng Việt (`vi/`)**](./vi/README.md)
 
-A comprehensive **10-lesson self-study curriculum** covering core system architecture, platform-level thinking, DSA & OOP/LLD, Android & iOS internals, memory management, multithreading/concurrency, state management, performance optimization, AI-assisted engineering, testing/security/release safety, tooling, and soft skills.
+A comprehensive **11-lesson self-study curriculum** covering core system architecture, platform-level thinking, DSA & OOP/LLD, Android & iOS internals, memory management, multithreading/concurrency, state management, performance optimization, AI-assisted engineering, testing/security/release safety, build & CI/CD deployment, tooling, and soft skills.
 
 ---
 
@@ -20,6 +20,7 @@ A comprehensive **10-lesson self-study curriculum** covering core system archite
 | 08 | **Modern AI-Assisted Engineering for Mobile Developers** | [Read (EN)](./en/08-ai-assisted-engineering.md) | [Đọc (VI)](./vi/08-ai-assisted-engineering.md) |
 | 09 | **Testing, Mobile Security & Release Safety (CI/CD)** | [Read (EN)](./en/09-testing-security-and-release.md) | [Đọc (VI)](./vi/09-testing-security-and-release.md) |
 | 10 | **Platform Engineering: Tooling, Persistence, Navigation & Debugging** | [Read (EN)](./en/10-tooling-persistence-navigation-and-debugging.md) | [Đọc (VI)](./vi/10-tooling-persistence-navigation-and-debugging.md) |
+| 11 | **Practical Mobile Build Pipeline & CI/CD Deployment Guide** | [Read (EN)](./en/11-build-and-cicd-deployment-guide.md) | [Đọc (VI)](./vi/11-build-and-cicd-deployment-guide.md) |
 
 ---
 
@@ -28,6 +29,6 @@ A comprehensive **10-lesson self-study curriculum** covering core system archite
 ```text
 .
 ├── README.md        # Bilingual landing page
-├── en/              # Full English version (README + 10 lessons)
-└── vi/              # Full Vietnamese version (README + 10 lessons)
+├── en/              # Full English version (README + 11 lessons)
+└── vi/              # Full Vietnamese version (README + 11 lessons)
 ```
